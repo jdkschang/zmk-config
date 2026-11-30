@@ -110,6 +110,9 @@
         COMBO(ampersand, &kp AMPS, 6 34, BAS LEF RIG)      // quick tap layer
         COMBO(layer_qmark, &kp QMARK, 30 34, BAS LEF RIG)     // quick tap layer
         COMBO(shift_qmark, &kp QMARK, 13 30, BAS LEF RIG)     // quick tap shift
+
+        // travel backup for / and shift+/ while position 30 is flaky
+        COMBO(backup_slash, &kp FSLH, 28 29, BAS)             // , + .
     };
 
     keymap {
